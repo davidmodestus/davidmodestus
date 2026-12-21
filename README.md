@@ -9,6 +9,9 @@ I am the founder of David Modestus Career Services, based in Abuja, Nigeria. I w
 - Executive Resume/CV
 - Board CV and Executive Bio
 - Complete Career Branding Package
+- ULP, Universal Leadership Portfolio: a leadership evidence portfolio showing scope, results, governance and board readiness
+- Brag Book: a curated achievement record with quantified wins and proof points for interviews, promotions and board conversations
+- Executive Career Profile: a polished leadership profile document for senior professionals, executives and board-level leaders
 - Graduate and Early-Career Resume and LinkedIn Profile
 - Job Seeker Resume and Cover Letter Package
 
