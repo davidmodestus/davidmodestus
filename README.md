@@ -2,7 +2,7 @@
 
 ## Executive Resume Writer and Career Branding Specialist
 
-I am the founder of David Modestus Career Services, based in Abuja, Nigeria. I work with executives, senior professionals and board-level leaders, helping them present their experience clearly through achievement-focused resumes, board CVs and LinkedIn optimisation.
+I am the founder of David Modestus Career Services, based in Niger State, Nigeria. I work with executives, senior professionals and board-level leaders, helping them present their experience clearly through achievement-focused resumes, board CVs and LinkedIn optimisation.
 
 ## Services
 
