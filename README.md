@@ -15,6 +15,10 @@ I am the founder of David Modestus Career Services, based in Niger State, Nigeri
 - Graduate and Early-Career Resume and LinkedIn Profile
 - Job Seeker Resume and Cover Letter Package
 
+## Certifications
+
+- Resume Writing and Job Interviewing, HP LIFE online course, HP Foundation (Certificate of Completion, December 2026)
+
 ## Work with me
 
 - **Contra:** [Work with me on Contra](https://contra.com/davidmodestus)
